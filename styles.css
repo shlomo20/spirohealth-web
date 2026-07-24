@@ -369,15 +369,14 @@ h1 {
   transform: translate(-50%, -50%);
 }
 
-.care-center-mark {
-  width: 2.6rem;
-  height: 2.6rem;
-  display: grid;
-  place-items: center;
+.care-center-kicker {
+  display: block;
   margin-bottom: 2.4rem;
-  border: 1px solid rgba(248, 255, 253, 0.38);
-  border-radius: 0.85rem 0.85rem 0.85rem 0.35rem;
-  font-weight: 750;
+  color: rgba(248, 255, 253, 0.72);
+  font-size: 0.67rem;
+  font-weight: 760;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
 }
 
 .care-center strong,
@@ -776,7 +775,7 @@ h1 {
     padding: 1.3rem;
   }
 
-  .care-center-mark {
+  .care-center-kicker {
     margin-bottom: 2rem;
   }
 
@@ -859,6 +858,7 @@ h1 {
   }
 
   .practice-panel p,
+  .care-center-kicker,
   .care-center > span:last-child {
     color: rgba(16, 35, 31, 0.75);
   }
