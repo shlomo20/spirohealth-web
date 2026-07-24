@@ -97,6 +97,7 @@ main > section,
   height: auto;
   display: block;
   flex: 0 0 auto;
+  background: transparent;
 }
 
 .site-nav {
