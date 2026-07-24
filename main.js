@@ -1,6 +1,6 @@
 (() => {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const targets = document.querySelectorAll(".hero, .section, .site-footer");
+  const targets = document.querySelectorAll("main > section, .site-footer");
 
   if (reduce || !("IntersectionObserver" in window)) {
     targets.forEach((el) => el.classList.add("is-visible"));
@@ -18,7 +18,7 @@
         }
       }
     },
-    { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
+    { rootMargin: "0px 0px -6% 0px", threshold: 0.1 }
   );
 
   targets.forEach((el) => observer.observe(el));
