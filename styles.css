@@ -78,7 +78,7 @@ main > section,
 }
 
 .site-header {
-  min-height: 4.75rem;
+  min-height: 7.75rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -88,26 +88,15 @@ main > section,
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
   color: var(--ink);
-  font-size: 1rem;
-  font-weight: 720;
-  letter-spacing: -0.02em;
   text-decoration: none;
-  white-space: nowrap;
 }
 
-.brand-symbol {
-  width: 2.15rem;
-  height: 2.15rem;
-  display: inline-grid;
-  place-items: center;
+.brand-logo {
+  width: 11rem;
+  height: auto;
+  display: block;
   flex: 0 0 auto;
-  border-radius: 50%;
-  color: var(--accent-ink);
-  background: var(--accent);
-  font-size: 0.85rem;
-  font-weight: 760;
 }
 
 .site-nav {
@@ -167,7 +156,7 @@ main > section,
 }
 
 .hero {
-  min-height: calc(100dvh - 4.75rem);
+  min-height: calc(100dvh - 7.75rem);
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(28rem, 1.1fr);
   align-items: center;
@@ -669,9 +658,8 @@ h1 {
   font-weight: 680;
 }
 
-.footer-logo .brand-symbol {
-  width: 1.9rem;
-  height: 1.9rem;
+.footer-logo .brand-logo {
+  width: 10rem;
 }
 
 .reveal {
@@ -740,6 +728,15 @@ h1 {
 
   .site-nav > a:not(.button) {
     display: none;
+  }
+
+  .site-header {
+    min-height: 6.75rem;
+    gap: 1rem;
+  }
+
+  .brand-logo {
+    width: 9rem;
   }
 
   .hero {
