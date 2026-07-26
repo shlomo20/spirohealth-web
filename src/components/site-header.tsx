@@ -43,7 +43,7 @@ export function SiteHeader() {
           <a
             href="#top"
             className="shrink-0 rounded-md transition-opacity hover:opacity-80"
-            aria-label="Spiro Health — top of page"
+            aria-label="Spiro Health, top of page"
           >
             <Logo width={132} priority className="h-11 w-auto" />
           </a>

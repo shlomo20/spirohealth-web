@@ -2,8 +2,8 @@
  * All site copy lives here. Edit this file to change the words on the page —
  * components read from it and never hard-code prose.
  *
- * Placeholders are written as [[NAME]] and are listed in the README. Replace
- * them with real values before launch.
+ * House style: no em dashes in visible copy. Use a colon, a comma clause, or a
+ * full stop instead.
  */
 
 export const site = {
@@ -28,14 +28,14 @@ export const cta = {
   href: site.appUrl,
   /** Shown directly beneath every primary CTA. There is no sign-up. */
   note: "Accounts are created by invitation only. Practice staff are added by an administrator; patients receive a portal invitation from their clinician.",
-  noteShort: "By invitation only — there is no public sign-up.",
+  noteShort: "By invitation only. There is no public sign-up.",
   patientLink: "Patient portal sign-in",
 } as const;
 
 export const hero = {
   eyebrow: "Lyme & complex chronic illness",
   headline: site.tagline,
-  lede: "Years of scattered records — outside labs, old prescriptions, symptoms that only make sense across time — assembled into one clear picture. Practice tools and an invite-only patient portal.",
+  lede: "Years of scattered records, from outside labs to old prescriptions to symptoms that only make sense across time, assembled into one clear picture. Practice tools and an invite-only patient portal.",
 } as const;
 
 export const problem = {
@@ -49,7 +49,7 @@ export const problem = {
     },
     {
       title: "The chart is a stack of snapshots",
-      body: "Conventional records are organised around one encounter at a time. They document a visit well and show an illness poorly — the shape of it lives between the visits.",
+      body: "Conventional records are organised around one encounter at a time. They document a visit well and show an illness poorly, because the shape of it lives between the visits.",
     },
     {
       title: "Someone retypes all of it",
@@ -61,7 +61,7 @@ export const problem = {
 export const principles = {
   eyebrow: "What we stand for",
   heading: "Built for the long arc of care.",
-  lede: "Five commitments that decide what this software does — and what it refuses to do.",
+  lede: "Five commitments that decide what this software does, and what it refuses to do.",
   items: [
     {
       title: "The whole history, on one screen",
@@ -77,7 +77,7 @@ export const principles = {
     },
     {
       title: "Patients are participants",
-      body: "The portal gives patients their labs, their medications, their care plan, their education materials — and a direct, secure line to the people treating them.",
+      body: "The portal gives patients their labs, their medications, their care plan, their education materials, and a direct, secure line to the people treating them.",
     },
     {
       title: "Privacy is a design constraint",
@@ -94,7 +94,7 @@ export const howItWorks = {
     {
       n: "01",
       title: "Records come in",
-      body: "Lab PDFs, outside records, photographs and completed paper forms — uploaded at the visit they belong to, or in a batch during onboarding.",
+      body: "Lab PDFs, outside records, photographs and completed paper forms, uploaded at the visit they belong to or in a batch during onboarding.",
     },
     {
       n: "02",
@@ -109,7 +109,7 @@ export const howItWorks = {
     {
       n: "04",
       title: "The picture becomes visible",
-      body: "Everything lands on one shared time axis — and the parts the patient needs are published to their portal.",
+      body: "Everything lands on one shared time axis, and the parts the patient needs are published to their portal.",
     },
   ],
 } as const;
@@ -121,7 +121,7 @@ export const features = {
   groups: [
     {
       title: "Unified patient record",
-      body: "One page per patient: overview, visits, notes, medications and allergies, results, care plans, flags, documents and portal — each a tab away, none of it a separate system.",
+      body: "One page per patient: overview, visits, notes, medications and allergies, results, care plans, flags, documents and portal. Each is a tab away, and none of it is a separate system.",
       art: "record",
     },
     {
@@ -131,17 +131,17 @@ export const features = {
     },
     {
       title: "AI document extraction",
-      body: "Upload a lab PDF, an outside record, a photo or a scanned form. Structured data is proposed, reviewed side-by-side with the original, and only then committed.",
+      body: "Upload a lab PDF, an outside record, a photo or a scanned form. Structured data is proposed, reviewed side by side with the original, and only then committed.",
       art: "extraction",
     },
     {
       title: "Clinical flags",
-      body: "A configurable rule engine plus per-visit analysis raises interactions, out-of-range results, worsening trajectories and missed follow-up into one practice-wide inbox — assignable, resolvable, and quieter over time as dismissals teach it.",
+      body: "A configurable rule engine plus per-visit analysis raises interactions, out-of-range results, worsening trajectories and missed follow-up into one practice-wide inbox that is assignable, resolvable, and quieter over time as dismissals teach it.",
       art: "flags",
     },
     {
       title: "Print & scan forms",
-      body: "Build the practice's own intake and follow-up questionnaires, including a per-day grid for week-long symptom tracking. Print them, hand them over, scan them back — the handwriting becomes data on the chart.",
+      body: "Build the practice's own intake and follow-up questionnaires, including a per-day grid for week-long symptom tracking. Print them, hand them over, scan them back, and the handwriting becomes data on the chart.",
       art: "forms",
     },
     {
@@ -170,7 +170,7 @@ export const features = {
 export const forPatients = {
   eyebrow: "For patients",
   heading: "Your history, in your hands.",
-  lede: "If you are a patient of the practice, the portal is yours. It holds the same record your clinician is working from — not a summary of it.",
+  lede: "If you are a patient of the practice, the portal is yours. It holds the same record your clinician is working from, not a summary of it.",
   items: [
     {
       title: "Your results",
@@ -178,7 +178,7 @@ export const forPatients = {
     },
     {
       title: "Your medications",
-      body: "What you are taking now and what you have taken before, with the dates — so you never have to reconstruct it from memory in an appointment.",
+      body: "What you are taking now and what you have taken before, with the dates, so you never have to reconstruct it from memory in an appointment.",
     },
     {
       title: "Your care plan",
@@ -186,7 +186,7 @@ export const forPatients = {
     },
     {
       title: "Your reading",
-      body: "Articles, documents and videos your clinician has chosen specifically for your case — not a generic library.",
+      body: "Articles, documents and videos your clinician has chosen specifically for your case, not a generic library.",
     },
     {
       title: "A direct line",
@@ -195,14 +195,14 @@ export const forPatients = {
   ],
   access: {
     title: "Getting access",
-    body: "Your clinician sends the invitation — there is nothing to sign up for here. If you are a patient of the practice and don't have portal access yet, ask at your next visit or call the office.",
+    body: "Your clinician sends the invitation. There is nothing to sign up for here. If you are a patient of the practice and don't have portal access yet, ask at your next visit or call the office.",
   },
 } as const;
 
 export const security = {
   eyebrow: "Security & privacy",
   heading: "Handled like it matters, because it does.",
-  lede: "This platform holds real medical records. These are the specific technical measures in place — not a badge, and not a promise.",
+  lede: "This platform holds real medical records. These are the specific technical measures in place, not a badge and not a promise.",
   items: [
     {
       title: "Files are never publicly addressable",
@@ -241,12 +241,6 @@ export const closing = {
 export const footer = {
   blurb:
     "A patient-management platform for Lyme disease and complex chronic illness care.",
-  contact: {
-    label: "The practice",
-    phone: "[[PRACTICE_PHONE]]",
-    email: "[[PRACTICE_EMAIL]]",
-    address: "[[PRACTICE_ADDRESS]]",
-  },
   legal: [
     { label: "Privacy", href: "/privacy" },
     { label: "Terms", href: "/terms" },

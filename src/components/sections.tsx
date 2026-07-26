@@ -64,7 +64,7 @@ export function Hero() {
               <TrendsArt className="h-auto w-full" />
             </div>
             <ArtNote>
-              Illustrative only — symptom scores, lab markers and treatment
+              Illustrative only. Symptom scores, lab markers and treatment
               periods on one shared axis. No patient data is shown.
             </ArtNote>
           </div>
@@ -227,14 +227,14 @@ export function HowItWorks() {
               <p className="mt-5 leading-relaxed text-charcoal/72">
                 The extraction is proposed, not applied. A clinician sees each
                 field beside the page it came from and accepts, corrects or
-                rejects it. That review is the point of the whole pipeline — the
+                rejects it. That review is the point of the whole pipeline: the
                 software does the transcription, the clinician keeps the
                 judgement.
               </p>
             </div>
             <div>
               <ExtractionArt className="h-auto w-full" />
-              <ArtNote>Illustrative only — no patient data is shown.</ArtNote>
+              <ArtNote>Illustrative only. No patient data is shown.</ArtNote>
             </div>
           </div>
         </div>

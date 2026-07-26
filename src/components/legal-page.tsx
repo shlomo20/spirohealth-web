@@ -33,7 +33,7 @@ export function LegalPage({
                 className="mt-10 rounded-2xl border border-dashed border-aqua bg-white p-6"
               >
                 <p className="font-display text-sm font-semibold text-charcoal">
-                  Placeholder — needs legal review before launch
+                  Placeholder: needs legal review before launch
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-charcoal/72">
                   The text below is a structural outline only. It has not been

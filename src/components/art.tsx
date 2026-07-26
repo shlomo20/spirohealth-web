@@ -67,7 +67,7 @@ export function TrendsArt({ className }: { className?: string }) {
       viewBox="0 0 580 400"
       className={className}
       role="img"
-      aria-label="Illustration: three health measures plotted on one shared time axis, with visit markers and a medication strip beneath. Sample shapes only — not real patient data."
+      aria-label="Illustration: three health measures plotted on one shared time axis, with visit markers and a medication strip beneath. Sample shapes only. Not real patient data."
     >
       <defs>
         <linearGradient id="fadeTeal" x1="0" y1="0" x2="0" y2="1">
@@ -200,7 +200,7 @@ export function ExtractionArt({ className }: { className?: string }) {
       viewBox="0 0 420 240"
       className={className}
       role="img"
-      aria-label="Illustration: a document on the left, structured rows on the right, with a review step between them. Sample shapes only — not real patient data."
+      aria-label="Illustration: a document on the left, structured rows on the right, with a review step between them. Sample shapes only. Not real patient data."
     >
       {/* source document */}
       <g>
@@ -296,7 +296,7 @@ export function CalendarArt({ className }: { className?: string }) {
       viewBox="0 0 300 220"
       className={className}
       role="img"
-      aria-label="Illustration: a month grid with some days tinted to show activity. Sample shapes only — not real patient data."
+      aria-label="Illustration: a month grid with some days tinted to show activity. Sample shapes only. Not real patient data."
     >
       <g>
         {Array.from({ length: 35 }).map((_, i) => {

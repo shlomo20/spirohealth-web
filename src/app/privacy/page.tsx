@@ -25,7 +25,7 @@ export default function PrivacyPage() {
         <p>
           The patient-management application and patient portal live at a
           different address and are reachable only by invited users. Information
-          handled there — including protected health information — is governed by
+          handled there, including protected health information, is governed by
           the practice&apos;s own privacy practices, not by this page.
         </p>
       </section>
@@ -33,17 +33,16 @@ export default function PrivacyPage() {
       <section>
         <h2>Notice of Privacy Practices</h2>
         <p>
-          [[NPP_REFERENCE]] — the practice&apos;s HIPAA Notice of Privacy
+          This section must carry the practice&apos;s HIPAA Notice of Privacy
           Practices, describing how medical information is used and disclosed and
-          the rights patients have over it, belongs here or at a link from here.
+          the rights patients have over it, or link to it. [[NPP_REFERENCE]]
         </p>
       </section>
 
       <section>
         <h2>Contact</h2>
         <p>
-          Questions about privacy should go to the practice at
-          [[PRACTICE_EMAIL]] or [[PRACTICE_PHONE]].
+          Questions about privacy should be directed to the practice.
         </p>
       </section>
     </LegalPage>

@@ -54,22 +54,31 @@ Components never hard-code prose and never hard-code a hex value.
 
 ## ⚠️ Placeholders that must be filled before launch
 
-These render visibly on the page (the footer ones inside a dashed outline) so
-they cannot ship unnoticed. Search the repo for `[[` to find them all.
+The marketing page itself carries **no placeholders** — there is deliberately no
+practice contact block anywhere on it. The only remaining `[[TOKENS]]` are on the
+two legal stubs, which are `noindex` and excluded in `robots.ts`. Search for `[[`
+to find them.
 
-| Placeholder            | Where                       | Needs                                  |
-| ---------------------- | --------------------------- | -------------------------------------- |
-| `[[PRACTICE_PHONE]]`   | footer, `/privacy`          | the practice's phone number            |
-| `[[PRACTICE_EMAIL]]`   | footer, `/privacy`          | a contact email address                |
-| `[[PRACTICE_ADDRESS]]` | footer                      | the practice's postal address          |
-| `[[LEGAL_ENTITY_NAME]]`| `/terms`                    | the registered legal entity            |
-| `[[NPP_REFERENCE]]`    | `/privacy`                  | HIPAA Notice of Privacy Practices      |
-| `[[ACCEPTABLE_USE_TERMS]]` | `/terms`                | account-holder obligations             |
-| `[[GOVERNING_LAW]]`    | `/terms`                    | governing jurisdiction                 |
+| Placeholder                | Where      | Needs                             |
+| -------------------------- | ---------- | --------------------------------- |
+| `[[LEGAL_ENTITY_NAME]]`    | `/terms`   | the registered legal entity       |
+| `[[NPP_REFERENCE]]`        | `/privacy` | HIPAA Notice of Privacy Practices |
+| `[[ACCEPTABLE_USE_TERMS]]` | `/terms`   | account-holder obligations        |
+| `[[GOVERNING_LAW]]`        | `/terms`   | governing jurisdiction            |
 
 **`/privacy` and `/terms` are structural outlines only.** They carry a loud
-placeholder banner, are `noindex`, and are excluded in `robots.ts`. They must be
-replaced with lawyer-reviewed text before launch.
+placeholder banner and must be replaced with lawyer-reviewed text before they are
+indexed or linked publicly.
+
+If a contact route is wanted later, add it to `src/content/site.ts` and render it
+in `src/components/site-footer.tsx`; nothing else needs to change.
+
+## House style
+
+**No em dashes in visible copy.** Use a colon, a comma clause, or a full stop.
+Page titles use `|` as the separator. This applies to everything a visitor can
+read, including `aria-label`s and image alt text. Code comments and this README
+are exempt.
 
 ## Brand
 

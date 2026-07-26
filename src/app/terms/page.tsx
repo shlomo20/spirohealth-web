@@ -33,9 +33,9 @@ export default function TermsPage() {
       <section>
         <h2>Acceptable use of the application</h2>
         <p>
-          [[ACCEPTABLE_USE_TERMS]] — account holders&apos; obligations, the
-          prohibition on credential sharing, and the consequences of misuse
-          belong here.
+          Account holders&apos; obligations, the prohibition on credential
+          sharing, and the consequences of misuse belong here.
+          [[ACCEPTABLE_USE_TERMS]]
         </p>
       </section>
 
