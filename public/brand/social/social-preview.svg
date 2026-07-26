@@ -5,9 +5,9 @@
   <rect x="704" width="496" height="630" fill="#BFD8D6"/>
   <circle cx="1110" cy="52" r="252" fill="#72AEB0"/>
   <circle cx="722" cy="650" r="210" fill="#FFFFFF"/>
-  <image href="logo-spiro.svg" x="72" y="60" width="250" height="144"/>
+  <image href="../logos/logo-spiro.svg" x="72" y="60" width="250" height="144"/>
   <text x="72" y="330" fill="#272B31" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Complex care,</text>
   <text x="72" y="405" fill="#272B31" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">clearly connected.</text>
   <text x="76" y="482" fill="#2F7E84" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Practice tools and an invite-only patient portal.</text>
-  <image href="spiro-mark.svg" x="850" y="90" width="150" height="475"/>
+  <image href="../logos/spiro-mark.svg" x="850" y="90" width="150" height="475"/>
 </svg>

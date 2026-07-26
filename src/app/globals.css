@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Spiro Health — brand design tokens.
+
+   The eight colours below are the ENTIRE palette. Nothing else is permitted.
+   Source: Spiro Health brand sheet + brand-assets-v2 kit.
+
+   Note: the printed brand sheet lists Soft Sage's RGB as 191,176,214 (a
+   lavender). That is a typo, confirmed by the owner. The hex #BFD8D6
+   (191,216,214) is authoritative — sage is a desaturated blue-green.
+--------------------------------------------------------------------------- */
+
+@theme {
+  /* Palette */
+  --color-charcoal: #272b31; /* primary ink, buttons, core brand */
+  --color-teal: #2f7e84; /* primary accent, CTAs, dark fields */
+  --color-aqua: #72aeb0; /* secondary accent, hovers, shapes */
+  --color-sage: #bfd8d6; /* supporting surfaces, illustrations */
+  --color-ivory: #f8f6ef; /* the page canvas */
+  --color-paper: #ffffff; /* cards, panels, contrast */
+  --color-slate: #6c7680; /* secondary text */
+  --color-mist: #e7eaec; /* hairlines, dividers */
+
+  /* Type */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-display: var(--font-poppins), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+
+  /* Elevation — shadows tint charcoal, never pure black */
+  --shadow-rest: 0 1px 2px 0 rgb(39 43 49 / 0.04), 0 1px 3px 0 rgb(39 43 49 / 0.06);
+  --shadow-lift: 0 2px 4px -1px rgb(39 43 49 / 0.05),
+    0 10px 24px -6px rgb(39 43 49 / 0.1);
+  --shadow-deep: 0 18px 48px -14px rgb(39 43 49 / 0.22);
+
+  /* Motion */
+  --ease-out-brand: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-rise: rise 0.7s var(--ease-out-brand) both;
+  --animate-vertebra: vertebra 0.5s var(--ease-out-brand) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes vertebra {
+    from {
+      opacity: 0;
+      transform: translateY(-10px) scale(0.7);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+--------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Anchor targets clear the sticky header */
+  :target,
+  section[id] {
+    scroll-margin-top: 6.5rem;
+  }
+
+  ::selection {
+    background-color: var(--color-sage);
+    color: var(--color-charcoal);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Respect the user's motion preference — kill all of it. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Utilities
+--------------------------------------------------------------------------- */
+
+@utility eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Scroll-reveal.
+   `.reveal` is VISIBLE by default, so the page is fully readable with no
+   JavaScript at all. The inline script at the top of <body> adds `.js` to
+   <html> before the first paint, which is what opts an element into starting
+   hidden — so content is never painted and then yanked away. An
+   IntersectionObserver then sets [data-visible] to release each element. */
+@utility reveal {
+  transition:
+    opacity 0.7s var(--ease-out-brand),
+    transform 0.7s var(--ease-out-brand);
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.js .reveal[data-visible="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
