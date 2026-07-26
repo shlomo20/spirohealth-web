@@ -8,8 +8,14 @@
 
 export const site = {
   name: "Spiro Health",
+  /** Display form, for prose. */
   domain: "spirohealth.org",
-  url: "https://spirohealth.org",
+  /**
+   * Canonical origin. Must match the host that actually serves the site: the
+   * apex 308-redirects to www, so canonical/OG/sitemap URLs use www. Pointing
+   * these at the apex would make every one of them a redirect.
+   */
+  url: "https://www.spirohealth.org",
   appUrl: "https://app.spirohealth.org",
   tagline: "Complex care, clearly connected.",
   description:
